@@ -1388,10 +1388,4 @@ export default function Home() {
       </section>
     </>
   );
-// }
-// git init
-// git add .
-// git commit -m "Portfolio in Next.js"
-// git branch -M main
-// git remote add origin https://github.com/Deepaksingh2537/deepak-portfolio-nextjs.git
-// git push -u origin main
+}
