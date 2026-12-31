@@ -1,5 +1,22 @@
 import ParticleCanvas from "@/components/ParticleCanvas";
 import Link from "next/link";
+
+const skills = [
+  ["Frontend", "HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Next.js"],
+  ["State Management", "Redux, Redux Toolkit, Context API"],
+  [
+    "UI & Styling",
+    "Tailwind CSS, Bootstrap 4/5, Material UI, Responsive Web Design",
+  ],
+  ["API Integration", "RESTful APIs, Axios, Fetch API, GraphQL, JSON"],
+  [
+    "Performance & Architecture",
+    "SSR, SSG, Code Splitting, Lazy Loading, Memoization, Reusable Components, Performance Optimization",
+  ],
+  ["UI/UX & Animation", "Figma, GSAP, Canva, Photopea, CSS Animations"],
+  ["Tools", "Git, GitHub, VS Code, Chrome DevTools"],
+];
+
 export default function Home() {
   return (
     <>
@@ -13,9 +30,7 @@ export default function Home() {
         <canvas
           id={"three-canvas"}
           className={"absolute inset-0 z-0 pointer-events-none opacity-40"}
-        />
-        
-        {" "}
+        />{" "}
         <div
           className={
             "relative w-full grid grid-cols-1 py-[40px] md:py-[60px] md:grid-cols-12 gap-6 items-center"
@@ -99,10 +114,8 @@ export default function Home() {
               }
             >
               {" "}
-              <span className={"word-create"} />
-              {" "}
-              <span className={"word-studio"} />
-              {" "}
+              <span className={"word-create"} />{" "}
+              <span className={"word-studio"} />{" "}
               <span className={"word-developer"} />
               <span className={"cursor"} />{" "}
             </h1>{" "}
@@ -247,139 +260,65 @@ export default function Home() {
           </div>{" "}
         </div>{" "}
       </section>
+
       <section
-        id={"about"}
-        className={
-          "relative min-h-screen flex items-center overflow-hidden bg-white px-[5%] py-20"
-        }
+        id="about"
+        className="relative min-h-screen flex items-center overflow-hidden bg-white px-[5%] py-20"
       >
-        {" "}
-      <ParticleCanvas />
-        
-        {" "}
-        <div
-          className={
-            "relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center w-full max-w-[1400px] mx-auto"
-          }
-        >
-          {" "}
-          <div className={"about-content space-y-10"}>
-            {" "}
-            <div className={"overflow-hidden"}>
-              {" "}
-              <h2
-                className={
-                  "reveal-text text-6xl text-black/70 md:text-[5.5vw] font-light leading-[1.1] tracking-tighter"
-                }
-              >
-                {" "}
-                <span className={"inline-block text-black py-1 font-bold"}>
-                  Know
-                </span>
-                {" About "}
-                <br />{" "}
-                <span className={"text-zinc-400 font-extralight"}>
+        <ParticleCanvas />
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center w-full max-w-[1400px] mx-auto">
+          <div className="space-y-8">
+            <div className="overflow-hidden">
+              <h2 className="reveal-text text-6xl md:text-[5.5vw] font-light leading-[1.1] tracking-tighter text-black/70">
+                <span className="font-bold text-black">Know</span> About
+                <br />
+                <span className="font-extralight text-zinc-400">
                   Deepak Kumar
-                </span>{" "}
-              </h2>{" "}
-            </div>{" "}
-            <div className={"space-y-6 max-w-lg text-zinc-600"}>
-              {" "}
-              <p className={"about-p text-lg leading-relaxed"}>
-                {" I'm a "}
-                <span className={"text-black font-medium"}>
-                  Frontend Developer
                 </span>
-                {
-                  " focused on transforming ideas and designs into modern, responsive, and high-performance digital experiences. With expertise in "
-                }
-                <span className={"text-black font-medium"}>
-                  {
-                    " React.js, Next.js, JavaScript, TypeScript, Tailwind CSS, Bootstrap, Redux, REST APIs, and API integration "
-                  }
-                </span>
-                {
-                  " , I create scalable interfaces with a strong focus on clean code, intuitive UI/UX, performance, and accessibility. "
-                }
-              </p>{" "}
-              <p
-                className={
-                  "about-p text-lg leading-relaxed border-l-2 border-[#ff9800] pl-6 italic"
-                }
-              >
-                {
-                  " Every pixel matters. I believe clean code and thoughtful design create exceptional digital experiences. "
-                }
-              </p>{" "}
-            </div>{" "}
-            <div className={"about-footer flex items-center gap-4 pt-8"}>
-              {" "}
-              <div
-                className={
-                  "logo-circle w-14 h-14 rounded-full bg-black flex items-center justify-center text-white text-1xl font-bold"
-                }
-              >
-                {" D "}
-              </div>{" "}
-              <div>
-                {" "}
-                <p
-                  className={
-                    "font-bold text-black uppercase tracking-widest text-xs"
-                  }
-                >
-                  {" Passionately Building "}
-                </p>{" "}
-                <p className={"text-zinc-500 text-sm"}>
-                  {" Modern & Responsive Web Applications "}
-                </p>{" "}
-              </div>{" "}
-            </div>{" "}
-          </div>{" "}
-          <div className={"about-visual relative"}>
-            {" "}
-            <div
-              className={
-                "main-card relative z-10 w-full aspect-[4/5] max-w-[550px] mx-auto rounded-[20px] overflow-hidden bg-zinc-100"
-              }
+              </h2>
+            </div>
+            <p className="about-p max-w-lg text-lg leading-relaxed text-zinc-600">
+              I&apos;m a{" "}
+              <span className="font-medium text-black">Frontend Developer</span>{" "}
+              who turns ideas and designs into fast, responsive web apps with
+              React.js, Next.js and TypeScript.
+            </p>
+            <div className="space-y-4">
+              {skills.map(([title, list]) => (
+                <div key={title} className="about-p">
+                  <h3 className="mb-2 text-xs font-bold uppercase tracking-widest text-[#ff9800]">
+                    {title}
+                  </h3>
+                  <ul className="flex flex-wrap gap-2">
+                    {list.split(", ").map((x) => (
+                      <li
+                        key={x}
+                        className="rounded-full border border-black/15 bg-white px-3 py-1 text-sm font-medium text-black"
+                      >
+                        {x}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <Link
+              href="/about"
+              className="inline-flex items-center gap-3 rounded-full bg-black px-7 py-3 text-sm font-bold text-white transition-colors hover:bg-[#ff9800]"
             >
-              {" "}
-              <img
-                src={"/assets/images/about.png"}
-                className={
-                  "w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
-                }
-                alt={"Team"}
-              />{" "}
-              <div
-                className={
-                  "absolute bottom-8 left-8 right-8 w-[240px] bg-white/90 backdrop-blur-md rounded-2xl p-3 shadow-xl translate-y-4"
-                }
-              >
-                {" "}
-                <div className={"flex items-center gap-2 mb-2"}>
-                  {" "}
-                  <span
-                    className={
-                      "w-2 h-2 rounded-full bg-green-500 animate-pulse"
-                    }
-                  />{" "}
-                  <p
-                    className={
-                      "text-[10px] uppercase tracking-widest font-bold text-[#ff9800]"
-                    }
-                  >
-                    {" Unleashing Boundless "}
-                  </p>{" "}
-                </div>{" "}
-                <h4 className={"text-xl font-bold text-[#2C2C2C]"}>
-                  {" Creativity & Code "}
-                </h4>{" "}
-              </div>{" "}
-            </div>{" "}
-          </div>{" "}
-        </div>{" "}
+              More About Me →
+            </Link>
+          </div>
+          <div className="main-card w-full aspect-[4/5] max-w-[550px] mx-auto rounded-[20px] overflow-hidden bg-zinc-100">
+            <img
+              src="/assets/images/about.png"
+              alt="Deepak Kumar"
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+            />
+          </div>
+        </div>
       </section>
+      
       <section
         id={"our-work"}
         className={
