@@ -62,7 +62,7 @@ export default function Navbar() {
           />{" "}
         </Link>{" "}
         <a
-          href={"/Resume/Deepak_Kumar_Frontend_Developer_Resume.pdf"}
+          href={"/Resume/Deepak_Kumar_Frontend_Developer.pdf"}
           download
           className={
             "group relative inline-flex items-center gap-2 px-5 py-2.5 border border-[#ff9800] text-[#ff9800] rounded-full font-semibold text-sm md:text-base overflow-hidden transition-all duration-300 hover:text-black"

@@ -61,7 +61,7 @@ export default function Effects() {
       if (counter) {
         const n = { v: 0 };
         gsap.to(n, {
-          v: 120,
+          v: 60,
           duration: 3,
           ease: "power4.out",
           onUpdate: () => {

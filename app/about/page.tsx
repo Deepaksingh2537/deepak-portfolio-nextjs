@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Experience from "@/components/Experience";
 import AboutMotion from "@/components/AboutMotion";
 import ParticleCanvas from "@/components/ParticleCanvas";
 
@@ -29,11 +30,6 @@ const steps = [
   ],
 ];
 
-const experience = [
-  ["Neebha Web Services Pvt. Ltd", "Front-End Developer", "Jun 2025 – Present"],
-  ["Milan Advance Technologies", "Front-End Developer", "May 2023 – Jun 2025"],
-  ["Rapid Smart Software", "Web Designer", "Apr 2022 – Mar 2023"],
-];
 
 function AboutIntro() {
   return (
@@ -162,16 +158,6 @@ export default function About() {
         <div className="a-glow absolute -bottom-20 -right-20 w-96 h-96 bg-[#ff9800] rounded-full blur-[120px] opacity-20 pointer-events-none" />
       </section>
 
-      <div className="overflow-hidden bg-[#ff9800] py-4 text-black" aria-hidden>
-        <div className="a-marquee flex w-max whitespace-nowrap text-2xl md:text-4xl font-bold uppercase">
-          {[0, 1].map((k) => (
-            <span key={k} className="pr-8">
-              React.js ✦ Next.js ✦ TypeScript ✦ Tailwind CSS ✦ Redux ✦ GSAP ✦
-              REST APIs ✦
-            </span>
-          ))}
-        </div>
-      </div>
 
       <AboutIntro />
 
@@ -197,39 +183,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="bg-[#0b0b0d] text-white py-24 px-6">
-        <div className="max-w-4xl mx-auto text-center mb-16">
-          <h2 className="text-4xl md:text-8xl font-semibold mb-6">
-            Experience
-          </h2>
-          <p className="text-zinc-500 md:text-lg leading-relaxed">
-            Over four years across web design and front-end development, turning
-            designs into responsive, user-friendly web applications.
-          </p>
-        </div>
-        <div className="relative max-w-7xl mx-auto">
-          <div className="a-line absolute left-0 top-0 h-full w-[2px] origin-top bg-[#ff9800]" />
-          {experience.map(([company, position, period]) => (
-            <div
-              key={company}
-              className="a-job grid gap-6 md:grid-cols-3 border-t border-white/10 py-10 pl-6"
-            >
-              <div>
-                <p className="label">Company Name</p>
-                <p className="value">{company}</p>
-              </div>
-              <div>
-                <p className="label">Position</p>
-                <p className="value">{position}</p>
-              </div>
-              <div className="md:text-right">
-                <p className="label">Period</p>
-                <p className="value">{period}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
+      <Experience />
 
       <section className="bg-white text-black py-20 px-6 text-center">
         <h2 className="a-head text-3xl md:text-6xl font-bold tracking-tighter mb-8">

@@ -1,3 +1,4 @@
+import Hero from "@/components/Hero";
 import ParticleCanvas from "@/components/ParticleCanvas";
 import Link from "next/link";
 
@@ -20,246 +21,7 @@ const skills = [
 export default function Home() {
   return (
     <>
-      <section
-        id={"hero"}
-        className={
-          "relative min-h-screen flex items-center justify-center px-[5%] py-10 md:py-20 overflow-hidden bg-black"
-        }
-      >
-        {" "}
-        <canvas
-          id={"three-canvas"}
-          className={"absolute inset-0 z-0 pointer-events-none opacity-40"}
-        />{" "}
-        <div
-          className={
-            "relative w-full grid grid-cols-1 py-[40px] md:py-[60px] md:grid-cols-12 gap-6 items-center"
-          }
-        >
-          {" "}
-          <div className={"md:col-span-8 self-start pt-20 md:pt-12"}>
-            {" "}
-            <p
-              id={"animated-text"}
-              className={
-                "text-2xl md:text-[24px] font-medium mb-4 text-white leading-[1.1] reveal max-w-3xl"
-              }
-            >
-              {" "}
-              <span className={"line leading-[1.2]"}>
-                {" "}
-                <span className={"word"}>Frontend Developer</span>{" "}
-                <span className={"word"}>specializing in</span>
-                <br /> <span className={"word"}>
-                  {"React.js, Next.js &"}
-                </span>{" "}
-                <span className={"word"}>TypeScript</span>
-                <br /> <span className={"word"}>
-                  {"UI & UX Development"}
-                </span>{" "}
-                <span className={"word"}>{"building "}</span>
-                <br /> <span className={"word"}>
-                  {" scalable E-Commerce"}
-                </span>{" "}
-                <span className={"word"}>{"& CRM "}</span>
-                <br />{" "}
-                <span className={"word"}>Business Applications</span>{" "}
-              </span>{" "}
-            </p>{" "}
-          </div>{" "}
-          <div
-            className={
-              "md:col-span-4 flex flex-col items-end self-start md:pt-12"
-            }
-          >
-            {" "}
-            <div className={"flex items-start"}>
-              {" "}
-              <span
-                id={"hero-counter"}
-                className={
-                  "text-4xl sync font-bold text-[#ff9800] leading-none"
-                }
-              >
-                0
-              </span>{" "}
-              <span
-                className={
-                  "text-4xl sync font-bold text-[#ff9800] leading-none"
-                }
-              >
-                +
-              </span>{" "}
-            </div>{" "}
-            <p
-              className={
-                "anim-text text-[16px] uppercase tracking-[0.2em] text-white font-bold text-right mt-2"
-              }
-            >
-              {" Projects Delivered "}
-              <br />
-              {" Successfully "}
-            </p>{" "}
-          </div>{" "}
-          <div
-            className={
-              "md:col-span-12 py-12 relative top-[100px] md:z-0 z-10 md:top-[100px] top-[220px] reveal"
-            }
-          >
-            {" "}
-            <h1
-              id={"hero-title"}
-              className={
-                "text-[14vw] font-bold md:text-[12vw] font-bold sync leading-[0.8] tracking-tighter text-center"
-              }
-            >
-              {" "}
-              <span className={"word-create"} />{" "}
-              <span className={"word-studio"} />{" "}
-              <span className={"word-developer"} />
-              <span className={"cursor"} />{" "}
-            </h1>{" "}
-          </div>{" "}
-          <div
-            className={
-              "z-10 md:col-span-6 flex flex-col gap-6 reveal md:pt-0 pt-[150px]"
-            }
-          >
-            {" "}
-            <div
-              className={
-                "text-[10px] md:text-[16px] font-bold text-white md:text-white/80 md:leading-relaxed"
-              }
-            >
-              {
-                " Frontend Developer | React.js & Next.js Building scalable responsive"
-              }
-              <br />
-              {
-                " and high-performance web applications with React.js, Next.js, "
-              }
-              <br />
-              {" TypeScript and modern UI technologies. "}
-            </div>{" "}
-            <div className={"flex gap-4"}>
-              {" "}
-              <Link
-                href={"/work"}
-                className={
-                  "px-8 py-3 hover:bg-[#ff9800] hover:text-white sync text-[14px] font-bold font-[Poppins] bg-white text-black transition-all inline-block text-center cursor-pointer"
-                }
-              >
-                {" SEE WORK → "}
-              </Link>{" "}
-              <a
-                href={
-                  "https://wa.me/919463360914?text=Hello Deepak! I came across your portfolio and would like to discuss a potential opportunity with you. Are you available to connect and discuss the details?"
-                }
-                target={"_blank"}
-                className={
-                  "px-8 py-3 border border-white/20 text-white sync text-[14px] font-bold font-[Poppins] hover:bg-white hover:text-black transition-all inline-block text-center cursor-pointer"
-                }
-              >
-                {" LET'S CHAT → "}
-              </a>{" "}
-            </div>{" "}
-          </div>{" "}
-          <div
-            className={"md:col-span-6 flex justify-end items-end relative z-20"}
-          >
-            {" "}
-            <Link
-              href={"/work"}
-              className={
-                "w-full max-w-[400px] p-5 border border-white/10 rounded-[2rem] group cursor-pointer transition-transform hover:scale-[1.02] relative z-10"
-              }
-            >
-              {" "}
-              <div className={"flex justify-between items-center px-2 mb-4"}>
-                {" "}
-                <div className={"flex flex-col gap-1"}>
-                  {" "}
-                  <span
-                    className={
-                      "text-[8px] sync tracking-[0.3em] text-[#ff9800] font-bold"
-                    }
-                  >
-                    FEATURED
-                  </span>{" "}
-                  <span className={"text-[10px] sync text-white/40"}>
-                    SHOWREEL \\ 2026
-                  </span>{" "}
-                </div>{" "}
-                <div className={"flex items-center gap-2"}>
-                  {" "}
-                  <span
-                    className={
-                      "w-1.5 h-1.5 rounded-full bg-[#ff9800] animate-pulse"
-                    }
-                  />{" "}
-                  <span className={"text-[8px] sync text-white/60 uppercase"}>
-                    Live
-                  </span>{" "}
-                </div>{" "}
-              </div>{" "}
-              <div
-                className={
-                  "aspect-video bg-zinc-950 rounded-[1.5rem] relative overflow-hidden flex items-center justify-center border border-white/5"
-                }
-              >
-                {" "}
-                <video
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  preload={"auto"}
-                  className={
-                    "absolute inset-0 w-full h-full object-cover transition-all duration-1000 ease-out group-hover:scale-110"
-                  }
-                >
-                  {" "}
-                  <source
-                    src={"/assets/video/EMG1uWJ1gG9zYgmlMKDIISuQ5EU.mp4"}
-                    type={"video/mp4"}
-                  />{" "}
-                </video>{" "}
-              </div>{" "}
-              <div className={"mt-4 px-2 flex justify-between items-end"}>
-                {" "}
-                <p
-                  className={
-                    "text-[11px] sync text-white font-bold leading-tight"
-                  }
-                >
-                  {" MOTION GRAPHICS"}
-                  <br />{" "}
-                  <span className={"text-white/40 font-medium"}>
-                    {"& DIRECTION"}
-                  </span>{" "}
-                </p>{" "}
-                <span className={"text-[9px] sync text-white/20"}>
-                  0:45 SEC
-                </span>{" "}
-              </div>{" "}
-            </Link>{" "}
-          </div>{" "}
-          <div
-            className={
-              "absolute inset-0 z-0 d-none flex items-center justify-center pointer-events-none"
-            }
-          >
-            {" "}
-            <img
-              src={"/assets/images/Deepak_Singh.jpeg"}
-              alt={""}
-              className={
-                "absolute bottom-[28rem] md:-bottom-20 w-[350px] h-[350px] object-contain md:w-[850px] md:h-[950px] object-cover opacity-80 mix-blend-lighten"
-              }
-            />{" "}
-          </div>{" "}
-        </div>{" "}
-      </section>
+      <Hero />
 
       <section
         id="about"
@@ -318,7 +80,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      
+
       <section
         id={"our-work"}
         className={
@@ -755,67 +517,6 @@ export default function Home() {
               </div>{" "}
             </div>{" "}
           </div>{" "}
-          <div
-            className={
-              "flex justify-center mb-6 fixed bottom-12 right-4 md:bottom-28 md:right-12 z-[9999]"
-            }
-          >
-            {" "}
-            <a
-              href={
-                "https://wa.me/919463360914?text=Hello Deepak! I came across your portfolio and would like to discuss a potential opportunity with you. Are you available to connect and discuss the details?"
-              }
-              target={"_blank"}
-              rel={"noopener noreferrer"}
-              id={"whatsappBtn"}
-              aria-label={"Chat on WhatsApp"}
-              className={
-                "whatsapp-btn group inline-flex items-center gap-3 px-4 py-4 rounded-full bg-[#25D366] text-white font-semibold shadow-lg"
-              }
-            >
-              {" "}
-              <svg
-                className={"whatsapp-icon w-8 h-8"}
-                viewBox={"0 0 24 24"}
-                fill={"currentColor"}
-                xmlns={"http://www.w3.org/2000/svg"}
-              >
-                {" "}
-                <path
-                  d={
-                    "M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L.05 24l6.27-1.64a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.91 0-3.18-1.24-6.17-3.44-8.43ZM12.06 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.97.99-3.62-.23-.37a9.88 9.88 0 0 1-1.52-5.3c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.91 7.02c0 5.47-4.45 9.9-9.92 9.9Zm5.44-7.42c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"
-                  }
-                />{" "}
-              </svg>{" "}
-            </a>{" "}
-          </div>{" "}
-          <a
-            href={"https://www.linkedin.com/in/deepak-kumar-bb49a0240/"}
-            target={"_blank"}
-            rel={"noopener noreferrer"}
-            id={"linkedinBtn"}
-            aria-label={"Visit LinkedIn Profile"}
-            className={
-              "social-float whatsapp-icon linkedin-btn fixed bottom-[8.5rem] md:bottom-[12.5rem] right-4 md:right-12 z-[9999] flex h-16 w-16 items-center justify-center rounded-full bg-[#0A66C2] text-white shadow-xl"
-            }
-          >
-            {" "}
-            <span className={"social-ring"} />{" "}
-            <svg
-              className={"linkedin-icon relative z-10 h-8 w-8"}
-              viewBox={"0 0 24 24"}
-              fill={"currentColor"}
-              xmlns={"http://www.w3.org/2000/svg"}
-            >
-              {" "}
-              <path
-                d={
-                  "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.999h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.602 0 4.267 2.37 4.267 5.455v6.287zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.114 20.452H3.56V8.999h3.554v11.453zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.454C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"
-                }
-              />{" "}
-            </svg>{" "}
-            <span className={"social-tooltip"}>{" LinkedIn "}</span>{" "}
-          </a>{" "}
           <div
             className={
               "mt-8 md:mt-12 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-end gap-10 reveal"
@@ -1292,7 +993,7 @@ export default function Home() {
             <div>
               {" "}
               <p className={"label"}>Company Name</p>{" "}
-              <p className={"value"}>Milan Advance Technologies</p>{" "}
+              <p className={"value"}>Milan Advanced Technologies</p>{" "}
             </div>{" "}
             <div>
               {" "}
