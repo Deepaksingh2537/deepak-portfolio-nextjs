@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import Link from "next/link";
 import AboutSection from "@/components/AboutSection";
+import ExperienceTimeline from "@/components/ExperienceTimeline";
 
 const skills = [
   ["Frontend", "HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Next.js"],
@@ -626,6 +627,7 @@ export default function Home() {
           />{" "}
         </div>{" "}
       </section>
+      
       <section
         className={
           "w-full max-w-[1360px] mx-auto px-6 py-14 md:pt-[100px] md:pb-[120px]"
@@ -890,85 +892,8 @@ export default function Home() {
           </div>{" "}
         </div>{" "}
       </section>
-      <section
-        className={
-          "relative bg-[#0b0b0d] text-white py-24 px-6 overflow-hidden"
-        }
-      >
-        {" "}
-        <div className={"max-w-5xl mx-auto text-center mb-20"}>
-          {" "}
-          <h2 className={"text-4xl md:text-8xl font-semibold mb-6"}>
-            Experience
-          </h2>{" "}
-          <p
-            className={
-              "text-[#6e6e6e] max-w-6xl mx-auto text-base md:text-lg leading-relaxed"
-            }
-          >
-            {
-              " Over the past 4 years, I have built responsive, user-friendly web applications and interactive interfaces using modern Front End technologies. I enjoy turning creative designs into high performance digital experiences while continuously learning and adopting the latest web development practices. "
-            }
-          </p>{" "}
-        </div>{" "}
-        <div className={"max-w-7xl mx-auto"}>
-          {" "}
-          <div className={"experience-item"}>
-            {" "}
-            <div>
-              {" "}
-              <p className={"label"}>Company Name</p>{" "}
-              <p className={"value"}>Neebha Web Services Pvt.Ltd</p>{" "}
-            </div>{" "}
-            <div>
-              {" "}
-              <p className={"label"}>Position</p>{" "}
-              <p className={"value"}>Front-End Developer</p>{" "}
-            </div>{" "}
-            <div className={"text-right"}>
-              {" "}
-              <p className={"label"}>Period</p>{" "}
-              <p className={"value"}>June/2025 – Present</p>{" "}
-            </div>{" "}
-          </div>{" "}
-          <div className={"experience-item"}>
-            {" "}
-            <div>
-              {" "}
-              <p className={"label"}>Company Name</p>{" "}
-              <p className={"value"}>Milan Advanced Technologies</p>{" "}
-            </div>{" "}
-            <div>
-              {" "}
-              <p className={"label"}>Position</p>{" "}
-              <p className={"value"}>Front-End Developer</p>{" "}
-            </div>{" "}
-            <div className={"text-right"}>
-              {" "}
-              <p className={"label"}>Period</p>{" "}
-              <p className={"value"}>May/2023 – Jun/2025</p>{" "}
-            </div>{" "}
-          </div>{" "}
-          <div className={"experience-item"}>
-            {" "}
-            <div>
-              {" "}
-              <p className={"label"}>Company Name</p>{" "}
-              <p className={"value"}>Rapid Smart Software</p>{" "}
-            </div>{" "}
-            <div>
-              {" "}
-              <p className={"label"}>Position</p>{" "}
-              <p className={"value"}>Web Designer</p>{" "}
-            </div>{" "}
-            <div className={"text-right"}>
-              {" "}
-              <p className={"label"}>Period</p>{" "}
-              <p className={"value"}>Apr/2022 – Mar/2023</p>{" "}
-            </div>{" "}
-          </div>{" "}
-        </div>{" "}
-      </section>
+
+      <ExperienceTimeline />
     </>
   );
 }
