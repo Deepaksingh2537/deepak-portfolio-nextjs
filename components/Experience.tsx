@@ -181,7 +181,7 @@ export default function Experience() {
             </span>
 
             <header className="relative flex items-center justify-between px-6 md:px-16 pt-6 text-sm font-bold uppercase tracking-[0.35em]">
-              <h2>Experience</h2>
+              <h2 className="text-2xl md:text-3xl font-bold">Experience</h2>
               <p className="opacity-60">
                 0{i + 1} / 0{experience.length}
               </p>

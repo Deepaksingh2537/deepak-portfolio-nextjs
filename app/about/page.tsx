@@ -30,7 +30,6 @@ const steps = [
   ],
 ];
 
-
 function AboutIntro() {
   return (
     <section
@@ -75,7 +74,7 @@ function AboutIntro() {
                   <h3 className="font-bold uppercase tracking-widest text-sm text-black">
                     {title}
                   </h3>
-                  <p className="text-zinc-500">{text}</p>
+                  <p className="text-lg text-zinc-600">{text}</p>
                 </div>
               </div>
             ))}
@@ -158,7 +157,6 @@ export default function About() {
         <div className="a-glow absolute -bottom-20 -right-20 w-96 h-96 bg-[#ff9800] rounded-full blur-[120px] opacity-20 pointer-events-none" />
       </section>
 
-
       <AboutIntro />
 
       <section className="bg-black text-white py-24 px-6">
@@ -187,7 +185,7 @@ export default function About() {
 
       <section className="bg-white text-black py-20 px-6 text-center">
         <h2 className="a-head text-3xl md:text-6xl font-bold tracking-tighter mb-8">
-          Have a project or a role in mind?
+          Let&apos;s Connect and Talk Tech
         </h2>
         <div className="flex flex-wrap justify-center gap-4">
           <Link

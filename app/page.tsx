@@ -1,6 +1,6 @@
 import Hero from "@/components/Hero";
-import ParticleCanvas from "@/components/ParticleCanvas";
 import Link from "next/link";
+import AboutSection from "@/components/AboutSection";
 
 const skills = [
   ["Frontend", "HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Next.js"],
@@ -22,64 +22,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-
-      <section
-        id="about"
-        className="relative min-h-screen flex items-center overflow-hidden bg-white px-[5%] py-20"
-      >
-        <ParticleCanvas />
-        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center w-full max-w-[1400px] mx-auto">
-          <div className="space-y-8">
-            <div className="overflow-hidden">
-              <h2 className="reveal-text text-6xl md:text-[5.5vw] font-light leading-[1.1] tracking-tighter text-black/70">
-                <span className="font-bold text-black">Know</span> About
-                <br />
-                <span className="font-extralight text-zinc-400">
-                  Deepak Kumar
-                </span>
-              </h2>
-            </div>
-            <p className="about-p max-w-lg text-lg leading-relaxed text-zinc-600">
-              I&apos;m a{" "}
-              <span className="font-medium text-black">Frontend Developer</span>{" "}
-              who turns ideas and designs into fast, responsive web apps with
-              React.js, Next.js and TypeScript.
-            </p>
-            <div className="space-y-4">
-              {skills.map(([title, list]) => (
-                <div key={title} className="about-p">
-                  <h3 className="mb-2 text-xs font-bold uppercase tracking-widest text-[#ff9800]">
-                    {title}
-                  </h3>
-                  <ul className="flex flex-wrap gap-2">
-                    {list.split(", ").map((x) => (
-                      <li
-                        key={x}
-                        className="rounded-full border border-black/15 bg-white px-3 py-1 text-sm font-medium text-black"
-                      >
-                        {x}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-3 rounded-full bg-black px-7 py-3 text-sm font-bold text-white transition-colors hover:bg-[#ff9800]"
-            >
-              More About Me →
-            </Link>
-          </div>
-          <div className="main-card w-full aspect-[4/5] max-w-[550px] mx-auto rounded-[20px] overflow-hidden bg-zinc-100">
-            <img
-              src="/assets/images/about.png"
-              alt="Deepak Kumar"
-              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
-            />
-          </div>
-        </div>
-      </section>
+      <AboutSection />
 
       <section
         id={"our-work"}
@@ -964,7 +907,7 @@ export default function Home() {
             }
           >
             {
-              " Over the past 4 years, I have built responsive, user-friendly web applications and interactive interfaces using modern front-end technologies. I enjoy turning creative designs into high-performance digital experiences while continuously learning and adopting the latest web development practices. "
+              " Over the past 4 years, I have built responsive, user-friendly web applications and interactive interfaces using modern Front End technologies. I enjoy turning creative designs into high performance digital experiences while continuously learning and adopting the latest web development practices. "
             }
           </p>{" "}
         </div>{" "}

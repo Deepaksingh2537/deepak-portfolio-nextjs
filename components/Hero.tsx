@@ -196,8 +196,9 @@ export default function Hero() {
           </div>
 
           <p className="h-fade mt-5 max-w-xl leading-relaxed text-white/60 md:text-lg">
-            I&apos;m Deepak Kumar. I turn designs into fast, responsive and
-            scalable web applications with React.js, Next.js and TypeScript.
+            I&apos;m Deepak Kumar, a Front-End Developer I turn designs into
+            fast, responsive and scalable web applications with React.js,
+            Next.js and TypeScript.
           </p>
 
           <div className="h-fade mt-8 flex flex-wrap gap-4">
